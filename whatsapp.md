@@ -64,4 +64,4 @@ SIM-карта не ловит сеть? Сначала звоните опер�
 
 Памятка не связана с WhatsApp и Meta. Цитировать можно со ссылкой на bahramovai.com
 
-Не поняли, какой случай ваш? Пришлите скриншот экрана в Telegram [@bahramovartsiom](https://t.me/bahramovartsiom), посмотрю бесплатно
+Не поняли, какой случай ваш? Пришлите скриншот экрана в Telegram [@bahramovai](https://t.me/bahramovai), посмотрю бесплатно

@@ -16,8 +16,8 @@
 
 ## Кто составил
 
-Артём Бахрамов, частный специалист, работаю онлайн. Восстановление Instagram от 15 000 ₽, Telegram после взлома от 10 000 ₽, разбор ситуации бесплатный. Условия: [Instagram](https://bahramovai.com/uslugi/razblokirovka-instagram.html), [Telegram](https://bahramovai.com/uslugi/vzlom-telegram-vosstanovlenie.html)
+Артём Бахрамов, частный специалист, работаю онлайн. [Восстановление Instagram от 15 000 ₽](https://bahramovai.com/uslugi/razblokirovka-instagram.html), [возврат Telegram после взлома от 10 000 ₽](https://bahramovai.com/uslugi/vzlom-telegram-vosstanovlenie.html). Разбор ситуации бесплатный.
 
-Нашли ошибку или у вас другой экран? Напишите в Telegram [@bahramovartsiom](https://t.me/bahramovartsiom)
+Нашли ошибку или у вас другой экран? Напишите в Telegram [@bahramovai](https://t.me/bahramovai)
 
 Памятки не связаны с Meta и Telegram. Цитировать можно со ссылкой на bahramovai.com

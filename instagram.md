@@ -73,7 +73,7 @@
 Никто, и я тоже. Решение принимает Meta.
 
 **Сколько стоит помощь специалиста?**
-У меня от 15 000 ₽, точную сумму называю после бесплатного разбора. Оплата 50/50 по договору: половина до начала, вторая - когда вы вошли в аккаунт. Обычно работа занимает 1-7 дней, сложные случаи дольше: ответ Instagram от меня не зависит. Пароль не прошу.
+[Восстановление Instagram от 15 000 ₽](https://bahramovai.com/uslugi/razblokirovka-instagram.html). Точную сумму называю после бесплатного разбора. Оплата 50/50 по договору: половина до начала, вторая - когда вы вошли в аккаунт. Обычно работа занимает 1-7 дней, сложные случаи дольше: ответ Instagram от меня не зависит. Пароль не прошу.
 
 ## Источники и подробности
 
@@ -81,8 +81,8 @@
 - [Справка Instagram: удаление аккаунта](https://www.facebook.com/help/instagram/139886812848894)
 - [Взломали инстаграм: как вернуть доступ](https://bahramovai.com/blog/instagram-vzlom-akkaunta-vernut-dostup-2026.html)
 - [Как написать в поддержку Instagram](https://bahramovai.com/blog/podderzhka-instagram-kak-napisat-2026.html)
-- [Условия и цена восстановления](https://bahramovai.com/uslugi/razblokirovka-instagram.html)
+- [Сравнение цен на восстановление Instagram](https://bahramovai.com/blog/skolko-stoit-vosstanovit-instagram-2026.html)
 
 Там, где написано по моему опыту, это мои наблюдения, а не правило Meta. Памятка не связана с Instagram и Meta. Цитировать можно со ссылкой на bahramovai.com
 
-Не поняли, какая строка таблицы ваша? Пришлите скриншот экрана в Telegram [@bahramovartsiom](https://t.me/bahramovartsiom), разберу бесплатно
+Не поняли, какая строка таблицы ваша? Пришлите скриншот экрана в Telegram [@bahramovai](https://t.me/bahramovai), разберу бесплатно
